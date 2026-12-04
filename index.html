@@ -26,32 +26,129 @@
 
     .simple-main {
       flex: 1;
-      display: flex;
-      align-items: center;
-      padding: 60px 0;
+      padding: 48px 0 64px;
     }
 
     .profile-card {
-      max-width: 1256px;
       width: 100%;
-      margin: 0 auto;
+      margin: 0 auto 44px;
       background: #28292c;
       border: 1px solid #3c4043;
       border-radius: 18px;
-      padding: 52px 56px;
+      padding: 44px 48px;
       box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35), 0 10px 30px rgba(0, 0, 0, 0.28);
+    }
+
+    .projects-section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #3c4043;
+    }
+
+    .projects-section-title {
+      font-size: 1.55rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin: 0;
+    }
+
+    .projects-count-pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      background: rgba(138, 180, 248, 0.12);
+      border: 1px solid rgba(138, 180, 248, 0.28);
+      padding: 5px 14px;
+      border-radius: var(--radius-full);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .project-card {
+      background: #28292c;
+      border: 1px solid #3c4043;
+      border-radius: 16px;
+      padding: 32px 34px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35), 0 8px 24px rgba(0, 0, 0, 0.24);
+      transition: border-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .project-card:hover {
+      border-color: rgba(138, 180, 248, 0.55);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), 0 0 24px rgba(138, 180, 248, 0.12);
+    }
+
+    .project-card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .project-index {
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-cyan);
+    }
+
+    .project-status {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: var(--radius-full);
+      background: rgba(129, 201, 149, 0.14);
+      color: #81c995;
+      border: 1px solid rgba(129, 201, 149, 0.3);
+    }
+
+    .project-card.upcoming {
+      background: rgba(40, 41, 44, 0.45);
+      border: 1.5px dashed #3c4043;
+      box-shadow: none;
+      justify-content: center;
+      min-height: 240px;
+    }
+
+    .project-card.upcoming:hover {
+      transform: none;
+      border-color: #5f6368;
+      box-shadow: none;
     }
 
     @media (max-width: 640px) {
       .simple-main {
-        padding: 32px 0;
+        padding: 28px 0 44px;
       }
 
       .profile-card {
         padding: 28px 22px;
+        margin-bottom: 32px;
       }
 
-      .featured-box {
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .project-card {
         padding: 24px 20px;
       }
     }
@@ -173,7 +270,7 @@
         <h1 class="profile-name">Daniel Victor</h1>
         <div class="profile-role">Product Manager</div>
 
-        <div class="profile-bio">
+        <div class="profile-bio" style="margin-bottom: 0;">
           <p style="margin-bottom: 14px;">
             Hi, I'm Daniel. I specialize in product discovery, customer research, product delivery, and growth
             optimization. Experienced in translating customer feedback into actionable product requirements,
@@ -186,28 +283,59 @@
           </p>
         </div>
 
-        <!-- Project Card -->
-        <div class="featured-box">
-          <h2 class="featured-title">Why I Killed My Own Feature Idea on the TBM App</h2>
-          <p class="featured-desc">
-            This is my first project, where I challenged my own assumptions and ultimately decided to kill my own
-            feature idea after conducting a Root Cause Analysis. Through this experience, I strengthened my practical
-            skills in <strong style="color: #8ab4f8;">Problem Discovery</strong>, <strong
-              style="color: #8ab4f8;">Customer Journey Decomposition</strong>, <strong style="color: #8ab4f8;">Root
-              Cause Analysis</strong>, and <strong style="color: #8ab4f8;">Research Methodologies</strong>.
-          </p>
+      </div>
 
-          <div class="action-group">
-            <a href="case-study-tbm.html" class="btn btn-primary">
-              <span>Explore Case Study</span>
-              <span>→</span>
-            </a>
-          </div>
+      <!-- Scalable Projects Section -->
+      <section id="projects">
+        <div class="projects-section-header">
+          <h2 class="projects-section-title">Selected Case Studies</h2>
+          <span class="projects-count-pill">01 Published</span>
         </div>
 
+        <div class="projects-grid">
+          <!-- Project 01 -->
+          <article class="project-card">
+            <div>
+              <div class="project-card-meta">
+                <span class="project-index">Case Study 01</span>
+                <span class="project-status">Published</span>
+              </div>
+              <h3 class="featured-title">Why I Killed My Own Feature Idea on the TBM App</h3>
+              <p class="featured-desc" style="margin-bottom: 0;">
+                This is my first project, where I challenged my own assumptions and ultimately decided to kill my own
+                feature idea after conducting a Root Cause Analysis. Through this experience, I strengthened my
+                practical skills in <strong style="color: #8ab4f8;">Problem Discovery</strong>, <strong
+                  style="color: #8ab4f8;">Customer Journey Decomposition</strong>, <strong style="color: #8ab4f8;">Root
+                  Cause Analysis</strong>, and <strong style="color: #8ab4f8;">Research Methodologies</strong>.
+              </p>
+            </div>
 
+            <div class="action-group">
+              <a href="case-study-tbm.html" class="btn btn-primary">
+                <span>Explore Case Study</span>
+                <span>→</span>
+              </a>
+            </div>
+          </article>
 
-      </div>
+          <!-- Project 02 Placeholder (Replace with your next case study) -->
+          <article class="project-card upcoming">
+            <div>
+              <div class="project-card-meta">
+                <span class="project-index" style="color: #9aa0a6;">Case Study 02</span>
+                <span class="project-status"
+                  style="background: rgba(138, 180, 248, 0.1); color: #8ab4f8; border-color: rgba(138, 180, 248, 0.25);">In
+                  Progress</span>
+              </div>
+              <h3 class="featured-title" style="color: #c4c9d0;">Next Product Case Study</h3>
+              <p class="featured-desc" style="color: #9aa0a6; margin-bottom: 0;">
+                Currently working on my next product management case study. Stay tuned for upcoming work in product
+                discovery, growth experimentation, and delivery.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
     </div>
   </main>
 
