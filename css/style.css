@@ -392,6 +392,20 @@ ul {
   border-radius: 50%;
   background: var(--accent-cyan);
   box-shadow: 0 0 10px var(--accent-cyan);
+  animation: brandLivePulse 2s ease-in-out infinite;
+}
+
+@keyframes brandLivePulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 0 12px var(--accent-cyan);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(0.82);
+    box-shadow: 0 0 4px var(--accent-cyan);
+  }
 }
 
 .brand-tag {
