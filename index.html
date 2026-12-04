@@ -145,13 +145,6 @@
       color: var(--text-muted);
     }
   </style>
-  <script>
-    // Clear any legacy AI disclaimer storage flags so the notification always renders on page load
-    try {
-      localStorage.removeItem('tbm_ai_disclaimer_dismissed');
-      sessionStorage.removeItem('tbm_ai_disclaimer_seen');
-    } catch (e) { }
-  </script>
 </head>
 
 <body class="simple-wrapper">
@@ -159,27 +152,10 @@
   <!-- Clean Top Nav -->
   <header class="navbar">
     <div class="container nav-inner">
-      <div class="nav-brand has-notification" id="brand-nav-container" style="cursor: pointer;">
+      <div class="nav-brand">
         <span class="brand-dot"></span>
         <span>Daniel</span>
         <span class="brand-tag">Product Manager</span>
-
-        <!-- Notification Badge '1' -->
-        <span class="notif-badge-count" id="notif-badge-1">1</span>
-
-        <!-- AI Methodology Popover Tooltip -->
-        <div class="brand-ai-popover">
-          <div class="brand-ai-popover-header">
-            <span>✦</span>
-            <span>Methodology & Research Note</span>
-          </div>
-          <p class="brand-ai-popover-text">
-            This project utilized AI to assist in brainstorming research methodologies, as well as rewriting and
-            improving the content for better clarity and understanding for the reader. All product discovery, telemetry
-            observations, strategic decisions, and research direction were independently authored by me using publicly
-            accessible data and standard client-side evaluation.
-          </p>
-        </div>
       </div>
     </div>
   </header>
@@ -241,43 +217,6 @@
       <p>© 2026 Daniel · Product Manager Portfolio</p>
     </div>
   </footer>
-
-  <!-- Dismiss notification on first hover script -->
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const brand = document.getElementById('brand-nav-container');
-      const badge = document.getElementById('notif-badge-1');
-      if (!brand) return;
-
-      let dismissed = false;
-      const dismissAiNotification = () => {
-        if (dismissed) return;
-        dismissed = true;
-        brand.classList.remove('has-notification');
-        if (badge && badge.parentNode) {
-          badge.style.opacity = '0';
-          badge.style.transform = 'scale(0.5)';
-          setTimeout(() => {
-            if (badge.parentNode) badge.remove();
-          }, 300);
-        }
-      };
-
-      brand.addEventListener('mouseenter', dismissAiNotification, { once: true });
-
-      brand.addEventListener('click', (e) => {
-        e.stopPropagation();
-        brand.classList.toggle('popover-open');
-        dismissAiNotification();
-      });
-
-      document.addEventListener('click', (e) => {
-        if (!brand.contains(e.target)) {
-          brand.classList.remove('popover-open');
-        }
-      });
-    });
-  </script>
 </body>
 
 </html>
