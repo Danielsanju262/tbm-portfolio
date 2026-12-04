@@ -79,11 +79,11 @@
       background: #28292c;
       border: 1px solid #3c4043;
       border-radius: 16px;
-      padding: 32px 34px;
+      padding: 28px 32px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 20px;
+      gap: 24px;
       box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35), 0 8px 24px rgba(0, 0, 0, 0.24);
       transition: border-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
     }
@@ -94,18 +94,14 @@
       box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), 0 0 24px rgba(138, 180, 248, 0.12);
     }
 
-    .project-card-header {
-      padding-bottom: 18px;
-      margin-bottom: 18px;
-      border-bottom: 1px solid #3c4043;
-    }
-
     .project-card-meta {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 12px;
+      gap: 12px;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid #3c4043;
     }
 
     .project-index {
@@ -301,16 +297,14 @@
           <!-- Project 01 -->
           <article class="project-card">
             <div>
-              <div class="project-card-header">
-                <div class="project-card-meta">
-                  <span class="project-index">Project 1</span>
-                  <span style="display: inline-flex; align-items: center; justify-content: center; padding: 5px 10px; border-radius: 8px; background: rgba(255, 255, 255, 0.94);">
-                    <img src="assets/tbm-logo.svg" alt="TBM" style="height: 18px; width: auto; display: block;">
-                  </span>
-                </div>
-                <h3 class="featured-title" style="margin-bottom: 0;">Why I Killed My Own Feature Idea on the TBM App</h3>
+              <div class="project-card-meta">
+                <span class="project-index">Project 1</span>
+                <span style="display: inline-flex; align-items: center; justify-content: center; padding: 5px 10px; border-radius: 8px; background: rgba(255, 255, 255, 0.94);">
+                  <img src="assets/tbm-logo.svg" alt="TBM" style="height: 18px; width: auto; display: block;">
+                </span>
               </div>
-              <p class="featured-desc" style="margin-bottom: 0;">
+              <h3 class="featured-title" style="margin-bottom: 12px;">Why I Killed My Own Feature Idea on the TBM App</h3>
+              <p class="featured-desc" style="line-height: 1.7; margin-bottom: 0;">
                 This is my first project, where I challenged my own assumptions and ultimately decided to kill my own
                 feature idea after conducting a Root Cause Analysis. Through this experience, I strengthened my
                 practical skills in <strong style="color: #8ab4f8;">Problem Discovery</strong>, <strong
