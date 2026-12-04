@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daniel · Product Manager</title>
+  <meta name="description" content="Product Manager Portfolio - Daniel">
+
+  <!-- Modern Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Minimalist layout overrides for index.html */
+    .simple-wrapper {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .simple-main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      padding: 60px 0;
+    }
+
+    .profile-card {
+      max-width: 1256px;
+      width: 100%;
+      margin: 0 auto;
+      background: #28292c;
+      border: 1px solid #3c4043;
+      border-radius: 18px;
+      padding: 52px 56px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35), 0 10px 30px rgba(0, 0, 0, 0.28);
+    }
+
+    @media (max-width: 640px) {
+      .simple-main {
+        padding: 32px 0;
+      }
+
+      .profile-card {
+        padding: 28px 22px;
+      }
+
+      .featured-box {
+        padding: 24px 20px;
+      }
+    }
+
+    .profile-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: var(--radius-full);
+      background: rgba(138, 180, 248, 0.1);
+      border: 1px solid rgba(138, 180, 248, 0.25);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      margin-bottom: 24px;
+    }
+
+    .profile-name {
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+
+    .profile-role {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #c4c9d0;
+      margin-bottom: 20px;
+    }
+
+    .profile-bio {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: 36px;
+    }
+
+    .featured-box {
+      background: rgba(32, 33, 36, 0.85);
+      border: 1px solid rgba(138, 180, 248, 0.25);
+      border-radius: var(--radius-md);
+      padding: 36px 40px;
+      margin-top: 36px;
+      margin-bottom: 0;
+      transition: all var(--transition-smooth);
+    }
+
+    .featured-box:hover {
+      border-color: var(--accent-cyan);
+      box-shadow: 0 0 30px rgba(138, 180, 248, 0.15);
+    }
+
+    .featured-tag {
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-cyan);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .featured-title {
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+
+    .featured-desc {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .action-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .simple-footer {
+      padding: 24px 0;
+      text-align: center;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+  </style>
+  <script>
+    // Clear any legacy AI disclaimer storage flags so the notification always renders on page load
+    try {
+      localStorage.removeItem('tbm_ai_disclaimer_dismissed');
+      sessionStorage.removeItem('tbm_ai_disclaimer_seen');
+    } catch (e) { }
+  </script>
+</head>
+
+<body class="simple-wrapper">
+
+  <!-- Clean Top Nav -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="nav-brand has-notification" id="brand-nav-container" style="cursor: pointer;">
+        <span class="brand-dot"></span>
+        <span>Daniel</span>
+        <span class="brand-tag">Product Manager</span>
+
+        <!-- Notification Badge '1' -->
+        <span class="notif-badge-count" id="notif-badge-1">1</span>
+
+        <!-- AI Methodology Popover Tooltip -->
+        <div class="brand-ai-popover">
+          <div class="brand-ai-popover-header">
+            <span>✦</span>
+            <span>Methodology & Research Note</span>
+          </div>
+          <p class="brand-ai-popover-text">
+            This project utilized AI to assist in brainstorming research methodologies, as well as rewriting and
+            improving the content for better clarity and understanding for the reader. All product discovery, telemetry
+            observations, strategic decisions, and research direction were independently authored by me using publicly
+            accessible data and standard client-side evaluation.
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Clean Main Content -->
+  <main class="simple-main">
+    <div class="container">
+      <div class="profile-card">
+
+        <div class="profile-badge">
+          <span class="brand-dot"></span>
+          <span>Product Management Portfolio</span>
+        </div>
+
+        <h1 class="profile-name">Daniel Victor</h1>
+        <div class="profile-role">Product Manager</div>
+
+        <div class="profile-bio">
+          <p style="margin-bottom: 14px;">
+            Hi, I'm Daniel. I specialize in product discovery, customer research, product delivery, and growth
+            optimization. Experienced in translating customer feedback into actionable product requirements,
+            prioritizing features, collaborating with different teams, and managing delivery backlogs.
+          </p>
+          <p style="margin-bottom: 0;">
+            I bring a strong understanding of conversion funnels, A/B testing, and commercial product metrics, supported
+            by a Finance and Accounting background from Christ University. Currently, I am pursuing an MSc in Marketing
+            (Product Management) at KEDGE Business School.
+          </p>
+        </div>
+
+        <!-- Project Card -->
+        <div class="featured-box">
+          <h2 class="featured-title">Why I Killed My Own Feature Idea on the TBM App</h2>
+          <p class="featured-desc">
+            This is my first project, where I challenged my own assumptions and ultimately decided to kill my own
+            feature idea after conducting a Root Cause Analysis. Through this experience, I strengthened my practical
+            skills in <strong style="color: #8ab4f8;">Problem Discovery</strong>, <strong
+              style="color: #8ab4f8;">Customer Journey Decomposition</strong>, <strong style="color: #8ab4f8;">Root
+              Cause Analysis</strong>, and <strong style="color: #8ab4f8;">Research Methodologies</strong>.
+          </p>
+
+          <div class="action-group">
+            <a href="case-study-tbm.html" class="btn btn-primary">
+              <span>Explore Case Study</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Clean Minimal Footer -->
+  <footer class="simple-footer">
+    <div class="container">
+      <p>© 2026 Daniel · Product Manager Portfolio</p>
+    </div>
+  </footer>
+
+  <!-- Dismiss notification on first hover script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const brand = document.getElementById('brand-nav-container');
+      const badge = document.getElementById('notif-badge-1');
+      if (!brand) return;
+
+      let dismissed = false;
+      const dismissAiNotification = () => {
+        if (dismissed) return;
+        dismissed = true;
+        brand.classList.remove('has-notification');
+        if (badge && badge.parentNode) {
+          badge.style.opacity = '0';
+          badge.style.transform = 'scale(0.5)';
+          setTimeout(() => {
+            if (badge.parentNode) badge.remove();
+          }, 300);
+        }
+      };
+
+      brand.addEventListener('mouseenter', dismissAiNotification, { once: true });
+
+      brand.addEventListener('click', (e) => {
+        e.stopPropagation();
+        brand.classList.toggle('popover-open');
+        dismissAiNotification();
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!brand.contains(e.target)) {
+          brand.classList.remove('popover-open');
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
